@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "dev": "npx tsc && python3 -m http.server 8000"
+  }
+}
